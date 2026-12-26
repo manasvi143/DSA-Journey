@@ -1,0 +1,9 @@
+# Compiled C++ executable
+main
+
+# Generated output
+output.txt
+
+# Object files
+*.o
+*.exe
